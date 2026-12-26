@@ -1,0 +1,44 @@
+# Godot editor and imported-resource cache
+.godot/
+.godot_user/
+
+# Local logs and temporary files
+*.log
+*.tmp
+*.temp
+*.bak
+
+# Dependencies, generated builds, and exports
+node_modules/
+build/
+dist/
+target/
+.export/
+export/
+out/
+coverage/
+
+# Local Godot downloads and generated exports
+Godot_v4.8-stable_win64*.exe
+!Godot_v4.8-stable_win64.exe
+export.cfg
+export_presets.cfg
+
+# Environment files and secrets
+.env
+.env.*
+!.env.example
+!.env.*.example
+secrets/
+*.pem
+*.key
+*.p12
+*.pfx
+*.secret
+credentials*.json
+
+# Common editor/OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
